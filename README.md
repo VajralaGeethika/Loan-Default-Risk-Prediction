@@ -1,5 +1,5 @@
 ## Loan Default Risk Prediction  
-## End-to-End Machine Learning Project
+## End-to-end machine learning project to predict loan default risk using real-world data.
 
 
 ## Problem Statement
@@ -100,3 +100,4 @@ Selected the model that best minimized **false negatives**, aligning with real-w
 ## Author
 **Geethika**  
 Aspiring Data Scientist | Data Analyst | Machine Learning Enthusiast
+
